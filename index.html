@@ -5,49 +5,62 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <link rel="icon" type="image/png" href="images/favicon.png" />
     <title>Web Cafe</title>
-  
+
+    <!-- style sheet -->
+     <!-- reset css -->
+      <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/reset-css@5.0.2/reset.min.css">
+     <!-- <link rel="stylesheet" href="css/reset.css" /> -->
+     <!-- 외부 스타일 -->
+    <link rel="stylesheet" href="css/style.css" /> 
+
+    <!-- 내부 스타일 -->
     <style>
-        h1, h2, h3, h4, h5, h6, h7 {
-          border: 1px solid blue;
-        }
-        h7 {
-          font-size: 32px;font-weight: bold;
-          color: hsl(171, 100%, 50%);
-        }
+      
+/* html */
+      html {
+        font-size: 100%;
+      }
+
+/* body */
+      body {
+        font-family: "나눔고딕", Nanum Gothic, "맑은 고딕", Malgun Gothic, sans-serif;
+        line-height: 1.7;
+        color: #432;
+      }
+     
     </style>
-  
+
   </head>
-  
+
   <body>
-    <div id="home" class="">
+    <div id="home" class="big-bg">
       <!--header-->
       <header>
-  
         <h1>
           <a href="index.html">
             <img class="logo" src="images/logo.svg" alt="WEB CAFE" />
           </a>
         </h1>
-  
+
         <!--nav : 메뉴페이지들-->
         <nav>
-  
           <ul class="main-nav">
             <li><a href="news.html">News</a></li>
             <li><a href="menu.html">Menu</a></li>
             <li><a href="contact.html">Contact</a></li>
           </ul>
-  
         </nav>
-  
       </header>
-  
     </div>
-    
-    <div>
-      
-    </div>
-  
-  </body>
 
+    <!--home content  -->
+    <div class="home-content wrapper">
+      <h2 class="page-title">We'll Make Your Day</h2>
+      <p>
+        멋진 카페에서 힐링 시간을 가지세요. 첨가물을 넣지 않은 재료로 건강한
+        을식을 만듭니다
+      </p>
+      <a class="button" href="menu.html">메뉴보기</a>
+    </div>
+  </body>
 </html>
