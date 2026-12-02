@@ -29,8 +29,22 @@
         padding: 0 4%;
       }
 
+      /* 큰 배경 이미지 */
+      .big-bg {
+        background-image: url("../images/main-bg.jpg");
+        background-size: cover;
+        background-position: center;
+        background-repeat: no-repeat;
+      }
+
+      /* 제목
+      5em : 부모크기의 5배
+      5rem : root(body)의 5배
+      */
       .page-title {
+        font-size: 5rem;
         font-family: "Philosopher", sans-serif;
         font-weight: 400;
-        font-style: normal;
+        text-transform: uppercase;
+
       }
