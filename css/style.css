@@ -60,7 +60,7 @@ img {
   background: #0090aa;
 }
 
-/* --------------- HEADER --------------- */
+/* ---------------- HEADER ---------------- */
 .page-header {
   display: flex;
   justify-content: space-between;
@@ -79,8 +79,32 @@ img {
   margin-left: 36px;
 }
 
+.main-nav a {
+  color: #432;
+}
 
+.main-nav a:hover {
+  color: #0bd;
+}
 
+/*--------------- home -------------------- */
+#home {
+ background-image: url("../images/main-bg.jpg");
+  min-height: 100vh;
+}
+
+.home-content .page-title {
+  text-transform: none;
+}
+
+.home-content {
+  text-align: center;
+  margin-top: 10%;
+}
+.home-content p {
+  font-size: 1.125rem;
+  margin: 10px 0 42px;
+}
 
 
 
