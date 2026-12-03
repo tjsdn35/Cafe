@@ -1,38 +1,73 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>Document</title>
     <style>
-        div, h2, p {
-            border: 1px solid red;
-        } 
-        #div1 {             
-            text-align :center;  
-            width: 80%;
-            /* margin: 10px 20px 10px 20px;  top right bottom left    
+      div,
+      h2,
+      p {
+        border: 1px solid red;
+      }
+      #div1 {
+        text-align: center;
+        width: 80%;
+        /* margin: 10px 20px 10px 20px;  top right bottom left    
             margin : 10px 20px; == top, right 나머지 복사 
             margin : 10px;  == 10px 10px 10px 10px;
             반드시 width < 100%  */
-            margin : 0px auto;  
-            margin-bottom: 30px;
-        } 
+        margin: 0px auto;
+        margin-bottom: 30px;
+      }
 
-        #div2, span {width :80%; height : 100px; }
-        #div2 { display: inline; }
-        span { display : block;}
+      #div2,
+      span {
+        width: 80%;
+        height: 100px;
+      }
+      #div2 {
+        display: inline;
+      }
+      span {
+        display: block;
+      }
+
+      a[target] {
+        background: yellow;
+      }
+
+      #a2 {
+        color: red;
+      }
+
+      a:first-child {
+        color: cyan;
+      }
+      a:first-of-type {
+        color: green;
+      }
+      a[href="http:www.daum.ne"] {
+       text-decoration: line-through;
+      }
 
     </style>
-</head>
-<body>
-   <div id="div1">
-    <h2>Hello</h2>
-    <p>안냥하세요</p>
-   </div>   
+  </head>
+  <body>
+    <div>
+        <h2>안녕하세요</h2>
+      <a href="http:www.naver.com" target="_blank">naver(새창)</a><br>
+      <a href="http:www.nate.com" id="a2">nate</a><br>
+      <a href="http:www.daum.net">daum</a><br>
+    </div>
 
-   <div id="div2">div2</div>
-   <span style="border:1px solid red;">span1</span>
-   <span style="border:1px solid red;">span2</span>
-</body>
+    <div id="div1">
+      <h2>Hello</h2>
+      <p>안냥하세요</p>
+    </div>
+
+    <div id="div2">div2</div>
+    <span style="border: 1px solid red">span1</span>
+    <span style="border: 1px solid red">span2</span>
+  </body>
 </html>
