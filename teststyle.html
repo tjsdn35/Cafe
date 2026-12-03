@@ -1,47 +1,38 @@
-<!doctype html>
+<!DOCTYPE html>
 <html lang="en">
-  <head>
-    <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Document</title>
-    
     <style>
+        div, h2, p {
+            border: 1px solid red;
+        } 
+        #div1 {             
+            text-align :center;  
+            width: 80%;
+            /* margin: 10px 20px 10px 20px;  top right bottom left    
+            margin : 10px 20px; == top, right 나머지 복사 
+            margin : 10px;  == 10px 10px 10px 10px;
+            반드시 width < 100%  */
+            margin : 0px auto;  
+            margin-bottom: 30px;
+        } 
 
-      div,h2, p {
-        border: 1px solid red;
-      }
-
-      #div1 {
-        text-align: center;
-        width: 80%;
-        margin: 0px auto; /* 상하좌우 가운데 정렬 */
-        /* margin: 10px 10px 10px 10px;  top right bottom left 
-        margin: 10px 20px;  top, right 나머지 복사 
-        margin: 10px; == 10px 10px 10px 10px;
-        반드시 width < 100%   */
-      }
-
-      #div2 span {
-        width: 80%;
-        height: 100px;
-      }
-      #div2 { display: inline; }
-      span { display: inline-block; }
+        #div2, span {width :80%; height : 100px; }
+        #div2 { display: inline; }
+        span { display : block;}
 
     </style>
-  </head>
+</head>
+<body>
+   <div id="div1">
+    <h2>Hello</h2>
+    <p>안냥하세요</p>
+   </div>   
 
-  <body>
-
-    <div id="div1">
-      <h2>hello</h2>
-      <p>안녕하세요</p>
-    </div>
-
-    <div id="div2">div2</div>
-
-    <span style="border: 1px solid red;">span1</span>
-    <span style="border: 1px solid red;">span2</span>
-
-  </body>
+   <div id="div2">div2</div>
+   <span style="border:1px solid red;">span1</span>
+   <span style="border:1px solid red;">span2</span>
+</body>
 </html>
