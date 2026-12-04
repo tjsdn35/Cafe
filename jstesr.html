@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h2>자바스크립트 연습</h2>
+    <div></div>
+    <button  id="btn1">눌러</button>
+    <button  id="btn2">눌러2</button>
+    <script>
+        // 자바스크립트 소스
+        const btn1El = document.getElementById('btn1');
+        btn1El.onclick = function() {
+           // alert('btn1 click');
+        const divEl = document.querySelector('div');
+            divEl.innerHTML = '<h3>안녕하세요</h3>';
+        }
+
+        const btn2El = document.querySelector('#btn2');
+        btn2El.onclick = function() {
+           // alert('btn2 클릭');
+            const divEl = document.querySelector('div');
+            divEl.style.color = 'red';
+            divEl.style.fontSize = '32px'; // font-size
+            divEl.style['background-color'] = 'yellow';
+        }
+
+
+    </script>
+</body>
+</html>
