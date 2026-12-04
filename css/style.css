@@ -1,172 +1,158 @@
 @charset "UTF-8";
 
-/* 공통 부분 */
+/*  공통 부분 */
 html {
-  font-size: 100%;
+    font-size : 100%;
 }
-
-
 /* body */
 body {
-  font-family:
-    "나눔고딕",
-    Nanum Gothic,
-    "맑은 고딕",
-    Malgun Gothic,
-    sans-serif;
-  line-height: 1.7;
-  color: #432;
+    font-family : "나눔고딕", NanumGothic, "맑은고딕", MalgunGothic, Sans-serif;
+    line-height: 1.7;
+    color : #432; 
 }
-
 a {
-  text-decoration: none;
+    text-decoration: none;
 }
 img {
-  max-width: 100%;
+    max-width: 100%;
 }
 .wrapper {
-  max-width: 1100px;
-  margin: 0 auto;
-  padding: 0 4%;
+    max-width: 1100px;
+    margin: 0 auto;
+    padding: 0 4%;
 }
-
 
 /* 큰 배경 이미지 */
-.big-bg {
-  /* background-image: url("../images/main-bg.jpg"); */
-  background-size: cover;
-  background-position: center;
-  background-repeat: no-repeat;
+.big-bg {   
+    background-size: cover;
+    background-position: center top;
+    background-repeat: no-repeat;
 }
 
-
-/* 제목
-      5em : 부모크기의 5배
-      5rem : root(body)의 5배
-      */
+/* 제목 
+5em :  부모크기의 5배
+5rem : root(body) 의 5배
+*/
 .page-title {
-  font-size: 5rem;
-  font-family: "Philosopher", sans-serif;
-  font-weight: 400;
-  text-transform: uppercase;
+    font-size: 5rem;
+    font-family: "Philosopher", sans-serif;
+    font-weight: 400;
+    text-transform: uppercase;
 }
 .sub-title {
-  font-size: 1.375rem;
-  padding: 0 8px 8px;
-  border-bottom: 2px #0bd solid;
-  font-weight: normal;
+    font-size : 1.375rem;
+    padding : 0 8px 8px;
+    border-bottom:2px #0bd solid;
+    font-weight: normal;
 }
 
-
-/* 버튼 */
+/*  버튼 */
 .button {
-  font-size: 1.375rem;
-  background: #0bd;
-  color: #fff;
-  border-radius: 5px;
-  padding: 18px 32px;
+    font-size : 1.375rem;
+    background: #0bd;
+    color: #fff;
+    border-radius : 5px;
+    padding: 18px 32px;
 }
 .button:hover {
-  background: #0090aa;
+    background: #0090aa;
 }
 
+/* iframe */
+iframe {
+    width: 100%;
+}
 
-/* ---------------- HEADER ---------------- */
+/* ----- HEADER  -------------------- */
 .page-header {
-  display: flex;
-  justify-content: space-between;
+    display : flex;
+    justify-content: space-between;
 }
 .logo {
-  width: 210px;
-  margin-top: 14px;
+    width: 210px;
+    margin-top: 14px;
 }
 .main-nav {
-  display: flex;
-  font-size: 1.25rem;
-  text-transform: uppercase;
-  margin-top: 34px;
+    display : flex;
+    font-size : 1.25rem;
+    text-transform: uppercase;
+    margin-top: 34px;
 }
-.main-nav li {
-  margin-left: 36px;
+.main-nav > li  {
+    margin-left: 36px;
 }
 
 .main-nav a {
-  color: #432;
+    color: #432;
 }
 
 .main-nav a:hover {
-  color: #0bd;
+    color:#0bd;
 }
 
-
-/*--------------- home -------------------- */
+/* ---------- Home ----------  */
 #home {
- background-image: url("../images/main-bg.jpg");
-  min-height: 100vh;
+    background-image: url(../images/main-bg.jpg);
+    min-height: 100vh;
 }
 
 .home-content .page-title {
-  text-transform: none;
+    text-transform: none;
 }
 
 .home-content {
-  text-align: center;
-  margin-top: 10%;
+    text-align: center;
+    margin-top : 10%;
 }
 .home-content p {
-  font-size: 1.125rem;
-  margin: 10px 0 42px;
+    font-size : 1.125rem;
+    margin : 10px 0 42px;
 }
 
-
-/*-------------------- news ---------------------- */
+/* ---------  News --------------  */
 #news {
-  background-image: url("../images/news-bg.jpg");
-  height: 270px;
-  margin-bottom: 40px;
+    background-image: url('../images/news-bg.jpg');
+    height: 270px;
+    margin-bottom: 40px;;
 }
 #news .page-title {
-  text-align: center;
-}
-.news-contents {
-  display: flex;
-  justify-content: space-between;
-  margin-bottom: 50px;
+    text-align: center;
 }
 
+.news-contents {
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 50px;
+}
 
 /* article 부분 */
 article {
-  width: 74%;
+    width: 74%;
 }
 .post-info {
-  position: relative;
-  padding-top: 40px;
-  margin-bottom: 40px;
+    position: relative;
+    padding-top:40px;
+    margin-bottom: 40px;
 }
-
-
-/* 원형 날짜 배지 */
 .post-date {
-  background: #0bd;
-  border-radius: 50%;
-  color: #fff;
-  width: 100px;
-  height: 100px;
-  font-size: 1.625rem;
-  text-align: center;
-  position: absolute;
-  top: 0;
-  padding-top: 10px;
-
+    background: #0bd;
+    border-radius: 50%;
+    color:#fff;
+    width: 100px;
+    height: 100px;
+    font-size :1.625rem;
+    text-align: center;
+    position: absolute;
+    top : 0;
+    padding-top:10px;
 }
 
 
-/* aside */
+
+/* aside 부분 */
 aside {
-  width: 22%;
+    width : 22%;
 }
-
 
 
 
