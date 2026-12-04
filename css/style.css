@@ -63,6 +63,17 @@ iframe {
     width: 100%;
 }
 
+/* footer */
+footer {
+    background:  #432;
+    text-align: center;
+    padding: 26px 0;
+    p {
+        color : #fff;
+        font-size : 0.875rem;
+    }
+}
+
 /* ----- HEADER  -------------------- */
 .page-header {
     display : flex;
@@ -131,7 +142,7 @@ article {
 }
 .post-info {
     position: relative;
-    padding-top:40px;
+    padding-top:4px;
     margin-bottom: 40px;
 }
 .post-date {
@@ -146,13 +157,83 @@ article {
     top : 0;
     padding-top:10px;
 }
+.post-date > span {
+    font-size : 1rem;
+    border-top : 1px  #ffffff solid;
+    padding-top : 6px;
+    display : block;
+    width: 60%;
+    margin:0 auto;
+}
 
+.post-title, .post-cat {
+    margin-left:120px;
+}
 
+.post-title {
+    font-family: "Yu Mincho", "YuMincho", serif;
+    font-size : 2rem;
+    font-weight: bold; 
+}
+
+article img {
+    margin-bottom : 20px;
+}
+article p {
+    margin-bottom:  20px;
+}
 
 /* aside 부분 */
 aside {
     width : 22%;
 }
+
+.sub-menu {
+    margin-bottom: 60px;
+    list-style :none;
+}
+.sub-menu li {
+    border-bottom : 1px #ddd solid;
+}
+.sub-menu a {
+    color : #432;
+    padding : 10px;
+    display : block;
+} 
+.sub-menu a:hover {
+    color : #0bd;
+}
+
+aside p {
+    padding: 12px 10px;
+}
+
+/*-------- Menu ----------------*/
+#menu {
+    background-image: url('../images/menu-bg.jpg');
+    min-height: 100vh;
+}
+.menu-content {
+    max-width: 560px;
+    margin-top: 10%;
+    .page-title {
+       text-align: center;
+    }
+    p {
+        font-size : 1.125rem;
+        margin: 10px 0 0;
+    }
+}
+
+.grid {
+    display : grid;
+    gap : 26px;
+    grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+    margin-top: 6%;
+    margin-bottom: 50px;
+}
+
+
 
 
 
